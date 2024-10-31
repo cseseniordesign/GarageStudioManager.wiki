@@ -1,4 +1,5 @@
-# Setup Instructions
+# Development Setup
+https://github.com/cseseniordesign/GarageStudioManager/blob/development/README.md
 
 Ensure you have the following software installed on your machine before proceeding:
 
