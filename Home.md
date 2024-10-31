@@ -1,24 +1,16 @@
 # Garage Studio Manager - Kiewit Hall Project
 
-Welcome to the **Garage Studio Manager** Wiki! This Wiki contains documentation for the Kiewit Hall project, designed to enhance the student workshop experience with accessible resources, secure storage, and streamlined project management tools.
+Welcome to the Wiki for the **Garage Studio Manager - Kiewit Hall Project**! This Wiki provides comprehensive documentation on the project’s purpose, setup instructions, features, and guidelines.
 
-## Quick Links
-Use the links below to navigate to different sections of the project documentation:
-
-- [Project Overview](Project-Overview): Learn about the project’s background, objectives, and impact on students.
-- [Setup Instructions](Setup-Instructions): Step-by-step guide for setting up the development environment.
-- [Release Notes](Release-Notes): Summary of updates, features, and improvements for each release.
-- [Feature Documentation](Feature-Documentation): Detailed descriptions of each feature in the system.
-- [Contribution Guidelines](Contribution-Guidelines): Guidelines for contributing to the project.
-- [Testing Instructions](Testing-Instructions): Instructions for testing the application, including manual and automated processes.
-- [Go to the Main Wiki Home Page](https://github.com/erohrs2/reservations/wiki)
+## Quick Links:
+- [Project Overview](https://github.com/cseseniordesign/GarageStudioManager/wiki/Project-Overview)
+- [Setup Instructions](https://github.com/cseseniordesign/GarageStudioManager/wiki/Setup-Instructions)
+- [Release Notes](https://github.com/cseseniordesign/GarageStudioManager/wiki/Release-Notes)
+- [Feature Documentation](https://github.com/cseseniordesign/GarageStudioManager/wiki/Feature-Documentation)
+- [Contribution Guidelines](https://github.com/cseseniordesign/GarageStudioManager/wiki/Contribution-Guidelines)
+- [Testing Instructions](https://github.com/cseseniordesign/GarageStudioManager/wiki/Testing-Instructions)
 
 ## Related Repositories
-For additional code and resources, refer to the following repositories:
 - [Current Repository: Garage Studio Manager](https://github.com/cseseniordesign/GarageStudioManager)
 - [Source Repository: UNL Reservations](https://github.com/unl/reservations)
-
-## Getting Started
-To dive in, start with the [Project Overview](Project-Overview) or go straight to the [Setup Instructions](Setup-Instructions) to get your environment ready.
-
-Happy exploring!
+# Redirect
