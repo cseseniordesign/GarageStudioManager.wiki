@@ -5,6 +5,7 @@ Welcome to the **Garage Studio Manager** Wiki! This Wiki contains documentation 
 ## Quick Links
 Use the links below to navigate to different sections of the project documentation:
 
+- [Go to the Main Home Page for Garage Studio Manager - Kiewit Hall Project (https://github.com/cseseniordesign/GarageStudioManager/wiki)
 - [Project Overview](Project-Overview): Learn about the project’s background, objectives, and impact on students.
 - [Setup Instructions](Setup-Instructions): Step-by-step guide for setting up the development environment.
 - [Release Notes](Release-Notes): Summary of updates, features, and improvements for each release.
