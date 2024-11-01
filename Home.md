@@ -7,7 +7,7 @@ Welcome to the Wiki for the **Garage Studio Manager - Kiewit Hall Project**! Thi
 - [Development Setup](https://github.com/cseseniordesign/GarageStudioManager/wiki/Setup-Instructions)
 - [Release Notes](https://github.com/cseseniordesign/GarageStudioManager/wiki/Release-Notes)
 - [Feature Documentation](https://github.com/cseseniordesign/GarageStudioManager/wiki/Feature-Documentation)
-- [Contribution Guidelines](https://github.com/cseseniordesign/GarageStudioManager/wiki/Contribution-Guidelines)
+- [Zenhub](https://app.zenhub.com/workspaces/unl-coe-kiewit-hall-66f489e56c37970b1dbca5ec/board)
 - [Testing Plan](https://github.com/cseseniordesign/GarageStudioManager/wiki/Testing-Instructions)
 
 ## Related Repositories
