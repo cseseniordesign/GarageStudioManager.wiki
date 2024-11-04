@@ -1,4 +1,4 @@
-# Release Notes
+# Releases
 
 ### [Release 1 - V1.0.0](https://github.com/cseseniordesign/GarageStudioManager/releases/tag/V1.0.0)
 **Date**: [11/04/2024]  
